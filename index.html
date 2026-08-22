@@ -3,347 +3,509 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#07111f" />
   <title>MineRush Privacy Policy</title>
 
   <style>
+    :root {
+      --bg: #07111f;
+      --bg-2: #0a1830;
+      --card: rgba(12, 27, 50, 0.94);
+      --text: #edf7ff;
+      --muted: #9db1c8;
+      --cyan: #42d8ff;
+      --cyan-2: #7be7ff;
+      --blue: #2f8cff;
+      --border: rgba(66, 216, 255, 0.22);
+      --soft-border: rgba(255, 255, 255, 0.08);
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.72;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(47, 140, 255, 0.18), transparent 34%),
+        radial-gradient(circle at 85% 10%, rgba(66, 216, 255, 0.12), transparent 30%),
+        linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 42%, #050b14 100%);
+      min-height: 100vh;
+    }
+
+    .page {
+      width: min(960px, calc(100% - 32px));
       margin: 0 auto;
-      padding: 40px 20px;
-      line-height: 1.7;
-      color: #1f2937;
-      background: #ffffff;
+      padding: 48px 0 72px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 24px;
+      padding: 34px 24px 28px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background:
+        linear-gradient(180deg, rgba(66, 216, 255, 0.07), rgba(47, 140, 255, 0.03)),
+        var(--card);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 7px 12px;
+      border: 1px solid rgba(66, 216, 255, 0.32);
+      border-radius: 999px;
+      color: var(--cyan-2);
+      background: rgba(66, 216, 255, 0.08);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
     }
 
     h1 {
-      margin-bottom: 8px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
     }
 
-    h2 {
-      margin-top: 32px;
-      color: #111827;
+    .subtitle {
+      margin: 12px auto 0;
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 1rem;
     }
 
     .updated {
-      color: #6b7280;
-      margin-bottom: 32px;
+      margin: 14px 0 0;
+      color: var(--cyan);
+      font-size: 0.92rem;
+      font-weight: 600;
     }
+
+    .card {
+      margin-top: 18px;
+      padding: 28px;
+      border: 1px solid var(--soft-border);
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.22);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--cyan);
+      font-size: 1.28rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: #dce9f7;
+    }
+
+    p:last-child { margin-bottom: 0; }
 
     ul {
-      padding-left: 24px;
+      margin: 10px 0 16px;
+      padding-left: 22px;
     }
 
+    li {
+      margin: 7px 0;
+      color: #dce9f7;
+    }
+
+    strong { color: #ffffff; }
+
     a {
-      color: #2563eb;
+      color: var(--cyan-2);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover,
+    a:focus { text-decoration: underline; }
+
+    .note {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-left: 3px solid var(--cyan);
+      border-radius: 10px;
+      color: #d9f7ff;
+      background: rgba(66, 216, 255, 0.07);
     }
 
     footer {
-      margin-top: 50px;
-      padding-top: 20px;
-      border-top: 1px solid #e5e7eb;
-      color: #6b7280;
+      margin-top: 26px;
+      padding: 22px 12px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 20px, 960px);
+        padding-top: 22px;
+      }
+
+      .hero {
+        padding: 26px 18px 22px;
+        border-radius: 18px;
+      }
+
+      .card {
+        padding: 22px 18px;
+        border-radius: 16px;
+      }
+
+      h2 { font-size: 1.16rem; }
     }
   </style>
 </head>
 
 <body>
-
-<h1>Privacy Policy for MineRush</h1>
-<p class="updated"><strong>Last Updated:</strong> August 12, 2026</p>
-
-<p>
-Mine (“we,” “our,” or “us”) operates the mobile game <strong>MineRush</strong>.
-</p>
-
-<p>
-This Privacy Policy explains how information may be collected, used,
-processed, and shared when you use MineRush.
-</p>
-
-<p>
-By using MineRush, you acknowledge the practices described in this Privacy Policy.
-</p>
-
-<h2>1. Information We Collect</h2>
-
-<p>
-MineRush does not require users to create an account and does not directly ask
-users to provide personal information such as their name, email address,
-phone number, address, contacts, photos, or payment card details.
-</p>
-
-<p>
-However, MineRush uses third-party services and advertising SDKs that may
-automatically collect or process certain information from your device.
-</p>
-
-<p>Depending on your device, region, privacy choices, and available services, this information may include:</p>
-
-<ul>
-  <li>Device or other identifiers, including advertising identifiers</li>
-  <li>IP address</li>
-  <li>Approximate location derived from information such as IP address</li>
-  <li>App interactions, including interactions with advertisements</li>
-  <li>App usage and engagement information</li>
-  <li>Diagnostic and performance information</li>
-  <li>Advertising-related information</li>
-  <li>Purchase-related information where applicable</li>
-</ul>
-
-<p>
-MineRush also stores certain gameplay information locally on your device,
-such as game progress, settings, inventory, statistics, rewards,
-purchased entitlements, and other game state required for the game to function.
-</p>
-
-<h2>2. Advertising</h2>
-
-<p>
-MineRush displays advertisements, including rewarded advertisements and
-interstitial advertisements.
-</p>
-
-<p>
-We use <strong>Unity LevelPlay</strong> as an advertising mediation platform.
-Advertising services used through or alongside LevelPlay may include:
-</p>
-
-<ul>
-  <li>Unity Ads</li>
-  <li>ironSource Ads</li>
-  <li>Google AdMob</li>
-</ul>
-
-<p>
-These advertising services may collect or process information such as
-device identifiers, approximate location, ad interactions, diagnostic
-information, app activity, and other information necessary for advertising,
-analytics, fraud prevention, security, and service operation.
-</p>
-
-<p>
-The specific advertisements shown and data processed may depend on your
-location, device settings, consent choices, and applicable law.
-</p>
-
-<h2>3. In-App Purchases</h2>
-
-<p>
-MineRush may offer optional in-app purchases, such as game resources,
-packs, or removal of forced advertisements.
-</p>
-
-<p>
-Purchases are processed through <strong>Google Play Billing</strong>.
-</p>
-
-<p>
-We do not directly receive or store your full credit card, debit card,
-or bank account information.
-</p>
-
-<p>
-Google Play may process payment and transaction information according to
-Google's own privacy policies and terms.
-</p>
-
-<p>
-MineRush may locally store purchase-related information or entitlements
-necessary to provide purchased content and restore eligible non-consumable purchases.
-</p>
-
-<h2>4. How Information Is Used</h2>
-
-<p>Information processed by MineRush or its third-party services may be used to:</p>
-
-<ul>
-  <li>Provide and operate the game</li>
-  <li>Save game progress and settings</li>
-  <li>Deliver rewarded and interstitial advertisements</li>
-  <li>Measure advertisement performance</li>
-  <li>Provide more relevant advertising where permitted</li>
-  <li>Process and restore in-app purchases</li>
-  <li>Maintain purchased entitlements</li>
-  <li>Detect fraud, abuse, or invalid advertising activity</li>
-  <li>Improve reliability and technical performance</li>
-  <li>Diagnose technical issues</li>
-  <li>Comply with legal and regulatory requirements</li>
-</ul>
-
-<h2>5. Third-Party Services</h2>
-
-<p><strong>Unity LevelPlay / ironSource Ads</strong><br>
-Used for advertising mediation, advertisement delivery, advertising analytics,
-and fraud prevention.</p>
-
-<p><strong>Unity Ads</strong><br>
-Used to provide advertisements and related measurement services.</p>
-
-<p><strong>Google AdMob / Google Mobile Ads</strong><br>
-Used to provide advertisements, advertising measurement, analytics,
-and fraud prevention.</p>
-
-<p><strong>Google Play Billing / Google Play Services</strong><br>
-Used to process in-app purchases and provide platform-related functionality.</p>
-
-<p>
-These companies process information according to their own privacy policies.
-We encourage users to review the privacy policies of the applicable third-party providers.
-</p>
-
-<h2>6. Local Game Data</h2>
-
-<p>MineRush stores certain gameplay data locally on your device. This may include:</p>
-
-<ul>
-  <li>Game progress</li>
-  <li>Player statistics</li>
-  <li>Battle progress and rating</li>
-  <li>Shield, Radar, Ticket, and other resource balances</li>
-  <li>Game settings</li>
-  <li>Reward progress</li>
-  <li>Purchase entitlements</li>
-  <li>Other game state required for gameplay</li>
-</ul>
-
-<p>
-This local data is used only to provide game functionality and persistence.
-</p>
-
-<p>
-Removing the application or clearing its application data may remove locally
-stored information unless it is restored through a supported platform feature.
-</p>
-
-<h2>7. Data Sharing</h2>
-
-<p>
-We do not sell personal information directly.
-</p>
-
-<p>
-Information may be processed or shared by third-party service providers when
-required to provide advertising, analytics, fraud prevention, payment processing,
-security, or other services used by MineRush.
-</p>
-
-<p>
-The exact data processed by these providers may vary depending on the provider,
-user region, device configuration, consent status, and applicable privacy laws.
-</p>
-
-<h2>8. Data Security</h2>
-
-<p>
-We take reasonable steps to protect information associated with MineRush.
-</p>
-
-<p>
-Third-party providers used by MineRush may use technical safeguards such as
-encryption in transit.
-</p>
-
-<p>
-However, no electronic transmission or storage method can be guaranteed to
-be completely secure.
-</p>
-
-<h2>9. Data Retention and Deletion</h2>
-
-<p>
-Gameplay data stored directly by MineRush is primarily stored locally on the
-user's device and is retained until it is changed, reset, application data is
-cleared, or the application is uninstalled, depending on the type of data.
-</p>
-
-<p>
-Information processed by third-party providers may be retained according to
-their own retention policies and legal obligations.
-</p>
-
-<p>
-Users may also use device-level privacy controls, including applicable
-advertising privacy or advertising identifier controls.
-</p>
-
-<p>
-If you have a privacy or deletion request relating specifically to MineRush,
-you may contact us using the email address provided below.
-</p>
-
-<p>
-MineRush currently does not require users to create an online MineRush account.
-</p>
-
-<h2>10. Children's Privacy</h2>
-
-<p>
-MineRush is not intended to knowingly collect personal information directly
-from children.
-</p>
-
-<p>
-Advertising and data processing may be subject to additional requirements
-depending on the user's age, region, Google Play target-audience configuration,
-and applicable laws.
-</p>
-
-<p>
-We will configure MineRush and its third-party services in accordance with the
-age group and target audience declared for the application on Google Play.
-</p>
-
-<h2>11. Privacy Rights</h2>
-
-<p>
-Depending on where you live, you may have rights relating to your personal
-information, including rights to access, delete, restrict, object to, or
-otherwise control certain processing.
-</p>
-
-<p>
-Some privacy choices may also be available directly through your Android device
-or through privacy tools provided by our advertising partners.
-</p>
-
-<p>
-You may contact us regarding MineRush privacy questions or requests using the
-contact information below.
-</p>
-
-<h2>12. Changes to This Privacy Policy</h2>
-
-<p>
-We may update this Privacy Policy from time to time to reflect changes to
-MineRush, third-party services, legal requirements, or data practices.
-</p>
-
-<p>
-When this policy is updated, the “Last Updated” date at the top of this page
-will be changed.
-</p>
-
-<h2>13. Contact Us</h2>
-
-<p>
-If you have questions, requests, or concerns regarding this Privacy Policy
-or MineRush's privacy practices, please contact:
-</p>
-
-<p>
-<strong>Developer:</strong> Mine<br>
-<strong>Application:</strong> MineRush<br>
-<strong>Email:</strong>
-<a href="mailto:davit.yakhshibekyan95@gmail.com">
-davit.yakhshibekyan95@gmail.com
-</a><br>
-<strong>Country:</strong> Armenia
-</p>
-
-<footer>
-  © 2026 Mine. All rights reserved.
-</footer>
-
+  <main class="page">
+    <section class="hero">
+      <span class="badge">MineRush</span>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        This Privacy Policy explains how information may be collected, used,
+        processed, stored, restored, and shared when you use MineRush.
+      </p>
+      <p class="updated"><strong>Last Updated:</strong> August 22, 2026</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Information We Collect</h2>
+
+      <p>
+        MineRush does not require users to create a MineRush account and does not
+        directly ask users to provide payment card or bank account information.
+      </p>
+
+      <p>
+        MineRush and third-party services used by the game may collect or process
+        certain information depending on your device, region, privacy choices,
+        consent status, and the services available to you.
+      </p>
+
+      <p>This information may include:</p>
+
+      <ul>
+        <li>Device or other identifiers, including advertising identifiers where available</li>
+        <li>IP address</li>
+        <li>Approximate location derived from information such as IP address</li>
+        <li>App interactions and gameplay activity</li>
+        <li>Interactions with advertisements</li>
+        <li>Crash logs, diagnostics, and app performance information</li>
+        <li>Advertising-related information</li>
+        <li>Purchase history and purchase entitlement information where applicable</li>
+        <li>In-game username and locally generated player identifier</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Local Game Data</h2>
+
+      <p>
+        MineRush stores certain game information locally on your device. This may include:
+      </p>
+
+      <ul>
+        <li>In-game username and player identifier</li>
+        <li>Level and XP</li>
+        <li>Game progress and gameplay statistics</li>
+        <li>Battle rating, battle statistics, and records</li>
+        <li>Game settings</li>
+        <li>Daily reward and reward progress</li>
+        <li>Battle Tickets, Radar, Shield, and other in-game resource balances</li>
+        <li>Other game state required to provide MineRush functionality</li>
+      </ul>
+
+      <p>
+        This data is used to provide gameplay, remember your settings and progress,
+        and maintain your current in-game state.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Android Backup and Restore</h2>
+
+      <p>
+        On supported Android devices, selected MineRush game data may be included
+        in Android backup or device-transfer services.
+      </p>
+
+      <p>
+        Backup and restoration are managed by Android and Google and may depend on
+        factors such as your Google account, device settings, network availability,
+        backup status, device compatibility, and whether a sufficiently recent backup exists.
+      </p>
+
+      <p>
+        MineRush cannot guarantee that all locally stored game data, or the most
+        recent changes to that data, will always be restored after uninstalling the
+        app, clearing app data, resetting a device, or moving to another device.
+      </p>
+
+      <div class="note">
+        Uninstalling MineRush or clearing its app data may result in the loss of
+        game progress, statistics, settings, or in-game resource balances if a
+        usable backup is not available or is not restored by Android.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. In-App Purchases and In-Game Resources</h2>
+
+      <p>
+        MineRush offers optional in-app purchases. Purchases are processed through
+        <strong>Google Play Billing</strong>.
+      </p>
+
+      <p>
+        MineRush does not directly receive or store your full credit card, debit card,
+        or bank account information.
+      </p>
+
+      <p>
+        Certain non-consumable purchase entitlements, including
+        <strong>Remove Ads</strong> and <strong>Starter Pack</strong> ownership,
+        may be restored through Google Play when the same eligible Google Play
+        account is used and Google Play confirms the entitlement.
+      </p>
+
+      <p>
+        Consumable in-game resources, including Battle Tickets, Radar, and Shield,
+        form part of the player's game state. Because these balances may depend on
+        locally stored and Android-backed data, MineRush cannot guarantee recovery
+        of unused consumable resources after uninstalling the app, clearing app data,
+        resetting a device, or changing devices.
+      </p>
+
+      <div class="note">
+        Restoring Starter Pack ownership does not automatically grant the Starter
+        Pack's consumable rewards again. This is intended to prevent duplicate rewards
+        and abuse of the purchase system.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5. Advertising and Consent</h2>
+
+      <p>
+        MineRush may display rewarded and interstitial advertisements.
+      </p>
+
+      <p>
+        Advertising and consent services may process information such as device
+        identifiers, approximate location, app interactions, diagnostics, and
+        advertising-related signals in accordance with applicable law and your
+        consent choices.
+      </p>
+
+      <p>
+        Where required, MineRush uses a consent flow that allows eligible users to
+        make or update privacy choices before advertising requests are made.
+      </p>
+
+      <p>
+        Purchasing <strong>Remove Ads</strong> removes forced interstitial advertising
+        as implemented by MineRush. Rewarded advertising may remain available because
+        it is voluntarily initiated by the player in exchange for an in-game reward.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Third-Party Services</h2>
+
+      <p>
+        MineRush uses third-party services to provide purchases, advertising,
+        consent, diagnostics, analytics, security, and related functionality.
+        These services may process information under their own privacy policies and terms.
+      </p>
+
+      <p>Services used by MineRush may include:</p>
+
+      <ul>
+        <li><strong>Google Play / Google Play Billing</strong> — in-app purchases and platform services</li>
+        <li><strong>Google Mobile Ads / AdMob</strong> — advertising and related measurement</li>
+        <li><strong>Google User Messaging Platform (UMP)</strong> — consent and privacy-choice management</li>
+        <li><strong>Unity LevelPlay / Unity Ads</strong> — advertising mediation and ad delivery</li>
+        <li><strong>AppLovin</strong> — advertising services used through the mediation setup where enabled</li>
+      </ul>
+
+      <p>
+        The exact data processed by a third-party service can depend on your device,
+        region, consent choices, and service configuration.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. How Information Is Used</h2>
+
+      <p>Information may be used to:</p>
+
+      <ul>
+        <li>Provide and maintain MineRush gameplay</li>
+        <li>Save and restore eligible player progress and settings</li>
+        <li>Process and restore eligible in-app purchases</li>
+        <li>Maintain purchase entitlements</li>
+        <li>Deliver rewarded and interstitial advertising</li>
+        <li>Measure advertising and app performance</li>
+        <li>Diagnose crashes and technical issues</li>
+        <li>Detect fraud, abuse, invalid activity, or purchase-related problems</li>
+        <li>Improve MineRush and its reliability</li>
+        <li>Comply with applicable legal and platform requirements</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>8. Data Sharing</h2>
+
+      <p>
+        We do not directly sell users' payment information.
+      </p>
+
+      <p>
+        Information may be processed or shared with third-party service providers
+        when necessary to provide advertising, analytics, diagnostics, fraud
+        prevention, payment processing, security, consent management, or other
+        services used by MineRush.
+      </p>
+
+      <p>
+        Third-party providers may process information according to their own
+        privacy policies, legal obligations, and service terms.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>9. Data Security</h2>
+
+      <p>
+        We take reasonable technical measures appropriate to the information and
+        services involved in MineRush.
+      </p>
+
+      <p>
+        Network communications used by integrated online services are expected to
+        use encrypted transport where supported by those services.
+      </p>
+
+      <p>
+        However, no method of electronic transmission or storage can be guaranteed
+        to be completely secure.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>10. Data Retention and Deletion</h2>
+
+      <p>
+        Locally stored MineRush game data generally remains on your device until
+        it is changed, cleared, removed by the operating system, or deleted when
+        you clear the app's storage or uninstall the app.
+      </p>
+
+      <p>
+        Selected game data may remain in Android or Google backup systems according
+        to your device and Google account backup settings and Google's retention practices.
+      </p>
+
+      <p>
+        MineRush does not currently operate a separate account-based cloud database
+        for player profiles.
+      </p>
+
+      <p>
+        Information processed by third-party services is retained and deleted
+        according to the applicable provider's policies and legal obligations.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>11. Children's Privacy</h2>
+
+      <p>
+        MineRush is intended for users aged 13 and older and is not intended for
+        children under 13.
+      </p>
+
+      <p>
+        Advertising and data processing may be subject to additional requirements
+        depending on the user's age, region, Google Play target-audience
+        configuration, consent status, and applicable law.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>12. Privacy Choices and Rights</h2>
+
+      <p>
+        Depending on your region and device, you may be able to manage advertising
+        consent, reset or limit advertising identifiers, manage Android or Google
+        backup settings, clear MineRush app data, uninstall the app, or use privacy
+        controls provided by third-party services.
+      </p>
+
+      <p>
+        Depending on where you live, you may also have legal rights relating to
+        personal information processed in connection with MineRush.
+      </p>
+
+      <p>
+        You may contact us regarding MineRush privacy questions or requests using
+        the contact information below.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>13. Changes to This Privacy Policy</h2>
+
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes to
+        MineRush, third-party services, platform requirements, legal requirements,
+        or data practices.
+      </p>
+
+      <p>
+        When this policy is updated, the <strong>Last Updated</strong> date at the
+        top of this page will be changed.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>14. Contact Us</h2>
+
+      <p>
+        If you have questions, requests, or concerns regarding this Privacy Policy
+        or MineRush's privacy practices, please contact:
+      </p>
+
+      <p>
+        <strong>Developer:</strong> Davit Yakhshibekyan<br />
+        <strong>Application:</strong> MineRush<br />
+        <strong>Email:</strong>
+        <a href="mailto:davit.yakhshibekyan95@gmail.com">davit.yakhshibekyan95@gmail.com</a><br />
+        <strong>Country:</strong> Armenia
+      </p>
+    </section>
+
+    <footer>
+      © 2026 MineRush. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
